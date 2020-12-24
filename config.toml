@@ -57,10 +57,9 @@ pygmentCodeFences = true
     url = "page/valorisation/"
     weight = 3
 
-
 [[menu.main]]
     name = "Stratégie"
-    url = "page/stratégie/"
+    url = "page/strategie/"
     weight = 4
 
 [[menu.main]]
