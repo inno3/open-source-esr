@@ -1,4 +1,4 @@
-baseurl = "https://opensource-esr.frama.io/rapport"
+baseurl = "https://inno3.frama.io/open-source-esr"
 contentdir    = "content"
 layoutdir     = "layouts"
 publishdir    = "public"
