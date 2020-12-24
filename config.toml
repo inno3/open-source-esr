@@ -48,11 +48,32 @@ pygmentCodeFences = true
     weight = 2
 
 [[menu.main]]
+    name = "Ouverture"
+    url = "page/ouverture/"
+    weight = 2
+
+[[menu.main]]
     name = "Valorisation"
     url = "page/valorisation/"
     weight = 3
 
+
 [[menu.main]]
-    name = "Stratégies"
+    name = "Stratégie"
     url = "page/stratégie/"
     weight = 4
+
+[[menu.main]]
+    name = "Recommandation"
+    url = "page/recommandation/"
+    weight = 5
+
+[[menu.main]]
+    name = "Aller plus loin"
+    url = "page/suite/"
+    weight = 6
+
+[[menu.main]]
+    name = "Recommandation"
+    url = "page/recommandation/"
+    weight = 7
