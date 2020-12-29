@@ -9,7 +9,7 @@ sein de l'Enseignement supérieur et la Recherche » (ESR) vise à :
     sources au sein de l'ESR et des enjeux, freins et besoins
     associés ;
 2.  recenser des projets diffusés en open source ou qui auraient
-    vocation à l'être et de les caractériser ;
+    vocation à l'être et les caractériser ;
 3.  décrire les positionnements et politiques des établissements en
     matière d'open source en articulation avec les stratégies de
     valorisation et d'autres perspectives (souveraineté, open data, open
@@ -41,7 +41,7 @@ Vous trouverez dans ce projet :
 
 ## Lecture en ligne du rapport 
 
-Le rapport est  accessible en ligne sur le site site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/)
+Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/)
 
 ### Licences 
 
