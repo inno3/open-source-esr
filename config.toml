@@ -73,6 +73,6 @@ pygmentCodeFences = true
     weight = 6
 
 [[menu.main]]
-    name = "Recommandation"
-    url = "page/recommandation/"
+    name = "Annexes"
+    url = "page/annexes/"
     weight = 7
