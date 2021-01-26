@@ -45,4 +45,4 @@ Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.or
 
 ### Licences 
 
-Le rapport est publié en [licence CC-BY](https://creativecommons.org/licenses/by/4.0/) et en [licence Ouverte 2.0]((https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)). Les scripts et les données sont en licence CC-0 et licence Ouverte 2.0. 
+Le rapport est publié en [licence CC-BY](https://creativecommons.org/licenses/by/4.0/) et en [licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)). Les scripts et les données sont publiés en licence Ouverte 2.0. 
