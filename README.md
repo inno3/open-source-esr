@@ -2,32 +2,18 @@
 
 ### Contexte 
 
-Commandée par Étalab, l'étude sur l'« ouverture des codes sources au
-sein de l'Enseignement supérieur et la Recherche » (ESR) vise à :
+Dans le cadre de l’appui attendu de la DINUM à la mission sur la politique publique de la donnée, Etalab a confié au cabinet Inno³ une étude relative à l’ouverture des codes sources au sein de l’Enseignement Supérieur et de la Recherche (ESR).Le but était de :
+1. dresser un premier panorama des pratiques de publication de codes sources au sein de l’ESR et des enjeux, freins et besoins associés ;
+2. recenser des projets diffusés en open source ou qui auraient vocation à l’être et de les caractériser ;
+3. décrire les positionnements et politiques des établissements en matière d’open source en articulation avec les stratégies de valorisation et d’autres perspectives (souveraineté, open data, open access, etc.).
 
-1.  dresser un premier panorama des pratiques de publication de codes
-    sources au sein de l'ESR et des enjeux, freins et besoins
-    associés ;
-2.  recenser des projets diffusés en open source ou qui auraient
-    vocation à l'être et les caractériser ;
-3.  décrire les positionnements et politiques des établissements en
-    matière d'open source en articulation avec les stratégies de
-    valorisation et d'autres perspectives (souveraineté, open data, open
-    access, etc.).
+L'étude a été partagée avec la mission du député Éric Bothorel, qui s’est appuyé sur ces éléments. es éléments viennent prolonger une réflexion que le Comité pour la Science Ouverte (CoSO) avait initié en 2019 avec la publication d’une note d’opportunité sur la valorisation des logiciels issus de la recherche: le but reste d’initier une discussion plus large autour de ces enjeux, désormais bien identifiés.
 
-Elle avait pour objectif d'alimenter la contribution d'Étalab auprès
-de la mission Bothorel sur « la politique de la donnée et des codes
-sources » et d'envisager quelques actions susceptibles d'être
-structurantes pour les années à venir.
 
 ### Méthodologie et démarche de science ouverte.
 
-Réalisée courant septembre 2020, cette étude s'appuie sur un
-questionnaire intitulé « pratiques de publication de codes sources
-au sein de l'Enseignement supérieur et de la Recherche (ESR) » (panorama
-des pratiques), complété par une vingtaine d'entretiens d'acteurs de la
-recherche et de l'enseignement supérieur et plusieurs autres études
-menées récemment sur des sujets connexes. 
+Réalisée courant septembre 2020, cette étude s'appuie sur un questionnaire intitulé « pratiques de publication de codes sources au sein de l'Enseignement supérieur et de la Recherche (ESR) » (panorama
+des pratiques), relayé par Etalab et le CoSO. En plus du questionnaire, une vingtaine d'entretiens d'acteurs de la recherche et de l'enseignement supérieur a été menée.
 
 Le questionnaire a été réalisé via limesurvey. Les données complètes ont été exportées en csv et anonymisées (suppression des colonnes dont les informations permettent de retrouver les personnes ayant répondu au questionnaire). L’analyse des données et l’obtention des graphiques ont été réalisé avec le langage de programmation Python. Un Jupyter Notebook est mis à disposition. 
 
@@ -37,7 +23,7 @@ Vous trouverez dans ce projet :
 
 - les [données anonymisées du questionnaire](./2020-12-02_QUES_opensourceESR-completed-answers_v1.0_anonym.csv)
 - le [Jupyter Notebook ayant permis de générer les figures](./2020_NOTEBOOK_OpenSource_ESR_v0.3.ipynb)
-- le [rapport en format pdf](./2020-12_RAPPORT_Etalab-OpenESR-v2.1_inno3.pdf)
+- le [rapport en format pdf](./Etalab-OpenESR-v2.2_final_publi.pdf)
 
 ## Lecture en ligne du rapport 
 
