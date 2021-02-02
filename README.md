@@ -25,9 +25,10 @@ Vous trouverez dans ce projet :
 - le [Jupyter Notebook ayant permis de générer les figures](./2020_NOTEBOOK_OpenSource_ESR_v0.3.ipynb)
 - le [rapport en format pdf](./Etalab-OpenESR-v2.2_final_publi.pdf)
 
-## Lecture en ligne du rapport 
+## Open access et open data
 
-Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/)
+Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/) et sur [HAL](https://hal.archives-ouvertes.fr/hal-03125456)
+Les données ouvertes sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/resultat-du-questionnaire-pratiques-de-publication-de-codes-sources-au-sein-de-lenseignement-superieur-et-de-la-recherche-esr/)
 
 ### Licences 
 
