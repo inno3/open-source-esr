@@ -21,7 +21,7 @@ Le questionnaire a été réalisé via limesurvey. Les données complètes ont �
 
 Vous trouverez dans ce projet : 
 
-- les [données anonymisées du questionnaire](./2020-12-02_QUES_opensourceESR-completed-answers_v1.0_anonym.csv)
+- les [données anonymisées du questionnaire](./2020-12-02_QUES_opensourceESR-completed-answers_v1.0_anonym.csv) disponibles également sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/resultat-du-questionnaire-pratiques-de-publication-de-codes-sources-au-sein-de-lenseignement-superieur-et-de-la-recherche-esr/)
 - le [Jupyter Notebook ayant permis de générer les figures](./2020_NOTEBOOK_OpenSource_ESR_v0.3.ipynb)
 - le [rapport en format pdf](./Etalab-OpenESR-v2.2_final_publi.pdf)
 
