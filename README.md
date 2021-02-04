@@ -21,14 +21,15 @@ Le questionnaire a été réalisé via limesurvey. Les données complètes ont �
 
 Vous trouverez dans ce projet : 
 
-- les [données anonymisées du questionnaire](./2020-12-02_QUES_opensourceESR-completed-answers_v1.0_anonym.csv) disponibles également sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/resultat-du-questionnaire-pratiques-de-publication-de-codes-sources-au-sein-de-lenseignement-superieur-et-de-la-recherche-esr/)
+- les [données anonymisées du questionnaire](./2020-12-02_QUES_opensourceESR-completed-answers_v1.0_anonym.csv)
 - le [Jupyter Notebook ayant permis de générer les figures](./2020_NOTEBOOK_OpenSource_ESR_v0.3.ipynb)
 - le [rapport en format pdf](./Etalab-OpenESR-v2.2_final_publi.pdf)
 
-## Open access et open data
+## Science ouverte : open access, open data et open source.  
 
-Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/) et sur [HAL](https://hal.archives-ouvertes.fr/hal-03125456)
-Les données ouvertes sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/resultat-du-questionnaire-pratiques-de-publication-de-codes-sources-au-sein-de-lenseignement-superieur-et-de-la-recherche-esr/)
+Le rapport est accessible en ligne sur le site [https://opensource-esr.pubpub.org/](https://opensource-esr.pubpub.org/) et sur [HAL](https://hal.archives-ouvertes.fr/hal-03125456).
+Les données ouvertes (résultats du questionnaire) sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/resultat-du-questionnaire-pratiques-de-publication-de-codes-sources-au-sein-de-lenseignement-superieur-et-de-la-recherche-esr/).
+Les scripts d'analyse (code source) dans le jupyter notebook de ce repértoire. 
 
 ### Licences 
 
